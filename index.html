@@ -479,5 +479,7 @@ const links=$$('nav .in a'),secs=links.map(a=>$(a.getAttribute('href'))),prog=$(
 const onScroll=()=>{const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);prog.style.width=(p*100)+'%';let a=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)a=i});links.forEach((l,i)=>l.classList.toggle('on',i==a))};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 }</script>
+<script data-goatcounter="https://umi.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
