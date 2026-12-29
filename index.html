@@ -163,6 +163,20 @@ nav a.on{background:var(--ink);color:var(--bg)}nav a.on i{color:var(--gold)}
 @media(max-width:640px){.flow,.ai,.pfacts{grid-template-columns:1fr}.po{overflow-x:auto}.po table{min-width:560px}}
 .pj{background:var(--ink);color:var(--bg);padding-block:clamp(44px,6vw,76px)}.pj .proj{border-color:rgba(255,255,255,.16)}.pj .proj .pn{background:var(--gold);color:var(--ink)}.pj .proj .pm,.pj .tlabel{color:var(--beige)}.pj .tldr{margin-bottom:0}.pj .tldr a.res{background:var(--gold);border-color:var(--gold)}.pj .tldr a.res small,.pj .tldr a.res span,.pj .tldr a.res b{color:var(--ink)}.pj .tldr a.res s{color:#6b5a32}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.pick button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,box-shadow .25s,background .25s,color .25s}.pick button:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(31,42,68,.4)}.pick button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.pick small{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD)}.pick b{font:700 22px/1.2 "Space Grotesk"}.pick span{font-size:15px;color:var(--mute)}.pick em{font-style:normal;font-size:13px;color:var(--mute)}.pick i{font-style:normal;font-weight:600;font-size:14px;margin-top:6px}.pick button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.pick button[aria-selected=true] small,.pick button[aria-selected=true] i{color:var(--gold)}.pick button[aria-selected=true] span,.pick button[aria-selected=true] em{color:var(--beige)}.bridges{display:flex;flex-wrap:wrap;gap:10px}#view{border-top:1px solid var(--line)}@media(max-width:700px){.pick{grid-template-columns:1fr}}
+.bw{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--bg)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips button{all:unset;cursor:pointer;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff}.chips button i{font-style:normal;color:var(--goldD);margin-left:4px}.chips button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.chips button[aria-selected=true] i{color:var(--gold)}.chips button:focus-visible{outline:2px solid var(--gold)}
+.kpis{display:flex;flex-wrap:wrap;gap:18px;font-size:12px;color:var(--mute)}.kpis .num{display:block;font:700 22px/1 "Space Grotesk";color:var(--ink);margin-bottom:2px}.kpis .bad .num{color:var(--warn)}.kpis div:last-child .num{font-size:15px;line-height:1.5}
+.po small.rt{display:block;font-size:12px;color:var(--mute);margin-top:2px;font-weight:400}
+.ctr{display:inline-block;white-space:nowrap;font-size:12px;font-weight:600;padding:4px 9px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}.ctr.g{color:#4d7a3a}.ctr.a{color:#8a5f0d;background:#fbf1da;border-color:#ecd49a}.ctr.r{color:var(--warn);background:var(--warnBg);border-color:#e9b3a3}.ctr.n{color:var(--mute)}
+.flag{display:inline-block;font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px}.flag.r{background:var(--warnBg);color:var(--warn)}.flag.a{background:#fbf1da;color:#8a5f0d}
+.only{max-width:none;width:auto;margin:0;padding:10px 16px;font-size:13px;color:var(--mute);background:var(--bg);border-bottom:1px solid var(--line)}
+.sc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:16px}
+.spo{border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px;background:#fff}.spo .sh{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;flex-wrap:wrap}.spo .sh b{font:700 15px/1.25 "Space Grotesk"}
+.spo .sm{margin:0;font-size:13px}.spo .risk{font-size:13px;padding:8px;border-radius:8px;background:var(--warnBg)}.spo .sb{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.tl{list-style:none;padding:0;margin:4px 0;display:flex;gap:3px}.tl li{flex:1;position:relative}.tl li span{display:block;height:6px;border-radius:3px;background:var(--beige)}.tl li.done span{background:var(--ink)}.tl li.cur span{background:var(--gold)}.tl li.cur.r span{background:var(--warn)}.tl li small{display:none}.tl li.cur small{display:block;position:absolute;top:10px;left:0;font-size:11px;white-space:nowrap;color:var(--mute)}
+.tl:has(li.cur){margin-bottom:18px}
+@media(max-width:900px){.sc{grid-template-columns:1fr}}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:30px}.fg .facts{grid-template-columns:1fr 1fr;margin-bottom:0}.fl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD);margin:0 0 8px}@media(max-width:560px){.fg{grid-template-columns:1fr}}
 .tlabel{font-size:13px;color:var(--mute);margin-bottom:10px}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 10px}
 .why div{background:var(--band);border-radius:14px;padding:16px 18px}
@@ -276,13 +290,17 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div>
     <div class="hi rv">Hello, I'm</div>
     <h1 class="rv d1">Khoa Cao</h1>
-    <p class="role rv d2">Business analyst who turns <em>factory questions</em> into numbers people trust.</p>
-    <p class="meta rv d2">Master's student, Project Management, VAMK · Vaasa · Summer 2027 trainee</p>
-    <div class="facts rv d3">
-      <div><span class="num"><span data-to="5">0</span>+</span>production sites use dashboards I helped build</div>
-      <div><span class="num">1 of <span data-to="30">0</span></span>Vaasa International Program, round 7 (autumn)</div>
-      <div><span class="num" data-to="2">0</span>team awards for client satisfaction, 2026</div>
-      <div><span class="num">1 of <span data-to="54">0</span></span>from 408 applicants, Deep Dive 2026</div>
+    <p class="role rv d2">Business analyst who turns <em>factory and supplier problems</em> into tools people can act on.</p>
+    <p class="meta rv d2">Master's student in Project Management at VAMK · Vaasa, Finland · Open to summer 2027 trainee roles</p>
+    <div class="fg rv d3">
+      <div><p class="fl">From my work</p><div class="facts">
+        <div><span class="num"><span data-to="5">0</span>+</span>production sites use the BI dashboards I helped build</div>
+        <div><span class="num" data-to="2">0</span>team awards for client satisfaction in 2026, one per client project</div>
+      </div></div>
+      <div><p class="fl">Selected for</p><div class="facts">
+        <div><span class="num">1 of <span data-to="30">0</span></span>participants in the Vaasa International Talent (VIT), round 7 (autumn)</div>
+        <div><span class="num">1 of <span data-to="54">0</span></span>chosen from 408 applicants for Deep Dive 2026</div>
+      </div></div>
     </div>
     <div class="cta rv d3"><a class="btn pri" href="#projects">See my work <span class="ar">↓</span></a><a class="btn" href="https://www.linkedin.com/in/umisanoomoi/">LinkedIn</a></div>
   </div>
@@ -319,14 +337,11 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <li><span class="who">Both</span><b>Track each milestone</b><span>One status per PO line, not one Excel file per buyer.</span></li>
   <li class="alert"><span class="who">System</span><b>Warns early</b><span>A milestone at risk turns amber before the delivery date is missed.</span></li>
 </ol>
-<div class="sec rv"><b>2</b>Try it: one PO list, two roles</div>
-<h2 class="rv d1">Same orders. Each role sees its own next step.</h2>
+<div class="sec rv"><b>2</b>Try it: two roles, two screens</div>
+<h2 class="rv d1">The buyer sees the whole commodity. The supplier sees only its own POs.</h2>
+<p class="mute rv d2" style="max-width:720px">Each PO follows a tracking template for its commodity. Day counters show who has to act and by when. Risk flags show what could move a date.</p>
 <div class="seg rv d2" id="roleSeg" data-v="0"><span class="pill"></span><button aria-pressed="true" data-v="0">Buyer view</button><button aria-pressed="false" data-v="1">Supplier view</button></div>
-<div class="po rv d2">
-  <div class="ph"><b>Active POs</b><span class="cnt" id="actCnt"></span></div>
-  <table><thead><tr><th>PO line</th><th>Next milestone</th><th>Due</th><th>Status</th><th>Your action</th></tr></thead><tbody id="poBody"></tbody></table>
-  <div class="pf">Invented orders and dates, for illustration only.</div>
-</div>
+<div class="po rv d2" id="roleView"></div>
 <div class="sec rv"><b>3</b>Where AI comes in (planned)</div>
 <div class="ai rv d1">
   <div><small>Outside the factory</small><b>External risk alerts</b><p>Flag outside events that could hit a delivery date, so the buyer can act before the supplier is late.</p></div>
@@ -562,19 +577,51 @@ tabs.forEach(b=>b.addEventListener('click',()=>tab(b.dataset.t)));
 $('#info').addEventListener('click',e=>{const on=e.currentTarget.getAttribute('aria-pressed')!=='true';e.currentTarget.setAttribute('aria-pressed',on);mock.classList.toggle('show-how',on)});
 /* reveal + section triggers */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');io.unobserve(el);
- if(el.classList.contains('facts'))count(el);
+ if(el.classList.contains('facts')||el.classList.contains('fg'))count(el);
  if(el.id==='mock')tab(0);
  if(el.querySelector&&el.querySelector('#stage')&&!RM)setTimeout(()=>{if(!$('#baSeg').dataset.touched)setBA(1)},1600);
 }),{threshold:.25});
 $$('.rv').forEach(el=>io.observe(el));
-/* P2 · SOTD role view */
-const PO=[["PO 1001 · Valve body","Machining done","12 Feb","g","On track",["Nothing needed",0],["Update progress",1]],
-["PO 1002 · Pump casing","Drawings approved","05 Feb","a","At risk",["Check reason and plan",1],["Explain the delay",1]],
-["PO 1003 · Steel frame","Milestone plan","—","n","Waiting for review",["Approve or counter-propose",1],["Nothing needed",0]],
-["PO 1004 · Gear set","Factory test","28 Jan","r","Late",["Agree a new date",1],["Propose a new date",1]],
-["PO 1005 · Bearing housing","Not started","—","n","New PO",["Nothing needed",0],["Acknowledge the PO",1]]];
-const poBody=$('#poBody'),actCnt=$('#actCnt');
-seg($('#roleSeg'),r=>{let c=0;poBody.innerHTML=PO.map(p=>{const a=p[5+r];c+=a[1];return `<tr><td><b>${p[0]}</b></td><td>${p[1]}</td><td>${p[2]}</td><td><span class="rag ${p[3]}">${p[4]}</span></td><td><span class="act${a[1]?' do':''}">${a[0]}</span></td></tr>`}).join('');actCnt.textContent=`${c} actions for the ${r?'supplier':'buyer'}`})(0);
+/* P2 · SOTD role views */
+const TPL={HF:["Drawings approved","Material received","Cutting","Welding","NDT","Painting","Factory test","Shipment"],PM:["Drawings approved","Material received","Rough machining","Heat treatment","Final machining","Inspection"],CA:["Pattern approved","Pouring","Heat treatment","Machining","Inspection","Shipment"]};
+const COM=[["Heavy fabrication","HF","HF-02"],["Precision machining","PM","PM-01"],["Casting","CA","CA-01"]];
+/* po, supplier, item, commodity, step index (-1 = before plan), counter [text, tone], risk [level, text] or null, buyer action [text, mine] */
+const POS=[
+["2101","Supplier A","Frame weldment","HF",3,["12 days to next milestone","g"],null,["Nothing needed",0]],
+["2102","Supplier B","Pressure vessel","HF",-1,["1 day left to review the plan","a"],null,["Approve or counter-propose",1]],
+["2103","Supplier B","Structural base","HF",1,["8 days overdue","r"],["High","Material shortage at sub-supplier"],["Agree a recovery date",1]],
+["2104","Supplier C","Skid frame","HF",-2,["Ack due in 2 days","n"],null,["Remind supplier",0]],
+["2201","Supplier D","Rotor shaft","PM",3,["5 days to next milestone","a"],["Medium","Test lab slot not confirmed"],["Check the risk",1]],
+["2202","Supplier A","Bearing housing","PM",5,["20 days to next milestone","g"],null,["Nothing needed",0]],
+["2203","Supplier D","Gear set","PM",-1,["Supplier reply due in 2 days","n"],null,["Wait for supplier",0]],
+["2301","Supplier E","Impeller casting","CA",2,["3 days overdue","r"],["High","Furnace schedule conflict"],["Agree a recovery date",1]],
+["2302","Supplier C","Pump casing","CA",1,["9 days to next milestone","g"],null,["Nothing needed",0]],
+["2105","Supplier B","Support frame","HF",-2,["Ack due in 2 days","n"],null,["Wait for supplier",0]]];
+const ME="Supplier B";
+const SUP=[["2102","Plan submitted. Waiting for buyer review.",["Buyer review: 1 day left","a"],null,["Nothing needed",0]],
+["2103","Material received is late.",["8 days overdue","r"],["High","Material shortage at sub-supplier · recovery 20 Feb"],["Update recovery plan",1]],
+["2105","New PO from the buyer.",["Acknowledge within 2 days","n"],null,["Acknowledge PO",1]]];
+const roleView=$('#roleView');let com=0;
+const stepTxt=p=>p[4]==-2?"Waiting for acknowledgement":p[4]==-1?"Tracking plan in review":TPL[p[3]][p[4]];
+const riskB=r=>r?`<span class="flag ${r[0]=='High'?'r':'a'}" title="${r[1]}">⚑ ${r[0]}</span><small class="rt">${r[1]}</small>`:'<span class="mute">—</span>';
+const ctr=c=>`<span class="ctr ${c[1]}">${c[0]}</span>`;
+const buyer=()=>{const c=COM[com],rows=POS.filter(p=>p[3]==c[1]);
+const k=[rows.length,rows.filter(p=>p[6]).length,rows.filter(p=>p[5][1]=='r').length,rows.filter(p=>p[7][1]).length];
+roleView.innerHTML=`<div class="ph"><b>Buyer workspace · all suppliers</b><span class="cnt">${k[3]} actions for you</span></div>
+<div class="bw"><div class="chips" role="tablist">${COM.map((x,i)=>`<button role="tab" aria-selected="${i==com}" data-c="${i}">${x[0]} <i>${POS.filter(p=>p[3]==x[1]).length}</i></button>`).join('')}</div>
+<div class="kpis"><div><span class="num">${k[0]}</span>active POs</div><div><span class="num">${k[1]}</span>risk flags</div><div class="${k[2]?'bad':''}"><span class="num">${k[2]}</span>overdue</div><div><span class="num">${c[2]}</span>tracking template · ${TPL[c[1]].length} milestones</div></div></div>
+<table><thead><tr><th>PO · Supplier</th><th>Current milestone</th><th>Day counter</th><th>Risk</th><th>Your action</th></tr></thead><tbody>${rows.map(p=>`<tr><td><b>PO ${p[0]} · ${p[2]}</b><small class="rt">${p[1]}</small></td><td>${stepTxt(p)}${p[4]>=0?`<small class="rt">${p[4]+1} of ${TPL[p[3]].length}</small>`:''}</td><td>${ctr(p[5])}</td><td>${riskB(p[6])}</td><td><span class="act${p[7][1]?' do':''}">${p[7][0]}</span></td></tr>`).join('')}</tbody></table>
+<div class="pf">Invented orders, suppliers and dates, for illustration only.</div>`;
+roleView.querySelectorAll('.chips button').forEach(b=>b.addEventListener('click',()=>{com=+b.dataset.c;buyer()}))};
+const tl=(t,i,tone)=>`<ol class="tl">${TPL[t].map((m,j)=>`<li class="${j<i?'done':j==i?'cur '+tone:''}" title="${m}"><span></span><small>${m}</small></li>`).join('')}</ol>`;
+const supplier=()=>{const all=POS;
+roleView.innerHTML=`<div class="ph"><b>Supplier portal · ${ME}</b><span class="cnt">${SUP.filter(x=>x[4][1]).length} actions for you</span></div>
+<p class="only">🔒 You see only the ${SUP.length} POs placed with ${ME}. The other ${POS.length-SUP.length} POs in the buyer's list are hidden.</p>
+<div class="sc">${SUP.map(x=>{const p=all.find(q=>q[0]==x[0]);return `<div class="spo"><div class="sh"><b>PO ${p[0]} · ${p[2]}</b>${ctr(x[2])}</div>
+<small class="rt">Template ${COM.find(c=>c[1]==p[3])[2]} · ${stepTxt(p)}</small>${tl(p[3],p[4],x[2][1])}<p class="sm">${x[1]}</p>
+${x[3]?`<div class="risk"><span class="flag r">⚑ ${x[3][0]}</span> ${x[3][1]}</div>`:''}<div class="sb"><span class="act${x[4][1]?' do':''}">${x[4][0]}</span>${p[4]>=0?'<span class="act">Report a risk</span>':''}</div></div>`}).join('')}</div>
+<div class="pf">Invented orders, suppliers and dates, for illustration only.</div>`};
+seg($('#roleSeg'),r=>r?supplier():buyer())(0);
 /* project picker */
 const pjw=$$('.pjw'),picks=$$('.pick button');
 const pick=(k,go)=>{picks.forEach(b=>b.setAttribute('aria-selected',b.dataset.proj==k));pjw.forEach(w=>w.hidden=w.dataset.proj!=k);if(go)pjw.find(w=>w.dataset.proj==k).scrollIntoView({behavior:RM?'auto':'smooth'})};
