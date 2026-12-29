@@ -177,6 +177,75 @@ nav a.on{background:var(--ink);color:var(--bg)}nav a.on i{color:var(--gold)}
 .tl:has(li.cur){margin-bottom:18px}
 @media(max-width:900px){.sc{grid-template-columns:1fr}}
 .fg{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:30px}.fg .facts{grid-template-columns:1fr 1fr;margin-bottom:0}.fl{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD);margin:0 0 8px}@media(max-width:560px){.fg{grid-template-columns:1fr}}
+.lead{font-size:16px;line-height:1.55;max-width:56ch;margin:0 0 10px;color:var(--ink)}
+.can{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:clamp(20px,3vw,36px)}
+.can div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.can small{display:block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD);margin-bottom:6px}
+.can b{display:block;font:700 17px/1.25 "Space Grotesk";margin-bottom:6px}.can p{margin:0;font-size:14px;color:var(--mute)}
+.can .val{background:var(--ink);border-color:var(--ink);color:var(--bg)}.can .val small{color:var(--gold)}.can .val p{color:var(--beige)}.can .val a{color:var(--gold)}
+.mine{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.mine div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.mine small{display:block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD);margin-bottom:6px}
+.mine b{display:block;font:700 18px/1.25 "Space Grotesk";margin-bottom:6px}.mine p{margin:0;font-size:14px;color:var(--mute)}
+.wflow{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:22px}
+@media(max-width:900px){.can,.mine,.wflow{grid-template-columns:1fr 1fr}}@media(max-width:560px){.can,.mine,.wflow{grid-template-columns:1fr}}
+.otl{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px 28px 26px;overflow:hidden}
+.otl .line{position:absolute;left:44px;right:44px;top:52px;height:6px;border-radius:3px;background:var(--beige)}
+.otl .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;background:var(--ink);transition:width 1.6s cubic-bezier(.4,.1,.2,1)}
+.otl ol{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;position:relative}
+.otl li{display:flex;flex-direction:column;align-items:center;gap:10px;width:16px;font-size:13px;color:var(--mute);white-space:nowrap}
+.otl li i{width:20px;height:20px;border-radius:50%;background:#fff;border:3px solid var(--beige);transition:all .4s}
+.otl li.on i{border-color:var(--ink);background:var(--ink)}
+.otl li.bad i{border-color:var(--warn);background:var(--warn);box-shadow:0 0 0 8px var(--warnBg)}
+.otl li.flag i{border-color:#c9921e;background:#e2b143;box-shadow:0 0 0 8px rgba(226,177,67,.25);animation:pulse 1.2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 14px rgba(226,177,67,.05)}}
+.otl .react{display:flex;align-items:baseline;gap:10px;margin-top:30px}
+.otl .react .num{font:700 clamp(44px,6vw,72px)/1 "Space Grotesk";color:var(--warn);transition:color .4s}
+.otl[data-m="1"] .react .num{color:#4d7a3a}
+.otl .react span:last-child{font-size:16px;color:var(--mute)}
+.otl .evt{margin-top:8px;font-weight:600;opacity:0;transform:translateY(8px);transition:all .5s .9s}.otl .evt.show{opacity:1;transform:none}
+.stepper{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;position:relative}
+.stepper button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:14px 8px;border-radius:14px;transition:background .3s}
+.stepper .ic{display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:#fff;border:2px solid var(--line);font-size:24px;transition:all .35s}
+.stepper b{font:700 14px/1.25 "Space Grotesk"}.stepper small{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD)}
+.stepper button.on{background:#fff;box-shadow:0 14px 28px -20px rgba(31,42,68,.5)}.stepper button.on .ic{background:var(--ink);border-color:var(--ink);color:var(--bg);transform:scale(1.08)}
+.stepper button.on.w .ic{background:#e2b143;border-color:#e2b143;color:var(--ink)}
+.stepper button:focus-visible{outline:2px solid var(--gold)}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.tags span{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:14px}
+.nxt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.nxt .t{background:var(--ink);color:var(--beige);border-radius:14px;padding:16px;font-size:14px}.nxt .num{display:block;font:700 36px/1 "Space Grotesk";color:var(--gold);margin-bottom:6px}
+.nxt .tai{background:var(--gold);color:var(--ink)}.nxt .tai .num{color:var(--ink)}
+.comp .cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.comp button{all:unset;box-sizing:border-box;cursor:pointer;perspective:900px;min-height:150px}
+.comp .in2{position:relative;width:100%;height:100%;min-height:150px;transition:transform .6s cubic-bezier(.3,.8,.2,1);transform-style:preserve-3d}
+.comp button:hover .in2,.comp button.flip .in2,.comp button:focus-visible .in2{transform:rotateY(180deg)}
+.comp .f,.comp .b{position:absolute;inset:0;border-radius:16px;padding:18px;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:space-between}
+.comp .f{background:#fff;border:1px solid var(--line)}.comp .f .ic{font-size:26px}.comp .f b{font:700 18px/1.25 "Space Grotesk"}
+.comp .b{background:var(--ink);color:var(--bg);transform:rotateY(180deg);font-size:14px;line-height:1.45}.comp .b small{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+@media(max-width:900px){.comp .cg,.nxt{grid-template-columns:1fr 1fr}.stepper{grid-template-columns:repeat(5,minmax(110px,1fr));overflow-x:auto}}
+@media(max-width:640px){.otl li span{font-size:11px}.otl li:nth-child(even) span{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.comp .in2,.otl .fill{transition:none}}
+.ba{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:8px}
+.bc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;transition:transform .3s,box-shadow .3s}
+.bc:hover{transform:translateY(-4px);box-shadow:0 18px 30px -22px rgba(31,42,68,.5)}
+.bc>b{font:700 15px/1.2 "Space Grotesk";margin-top:4px}.bc .btl{font-size:12px;color:var(--goldD);font-weight:600}
+.vis{height:120px;border-radius:10px;background:var(--bg);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.us .card1{width:86%;background:#fff;border-left:4px solid var(--gold);border-radius:6px;padding:8px;box-shadow:0 6px 14px -10px rgba(0,0,0,.4);transform:rotate(-2deg);transition:transform .4s}
+.bc:hover .us .card1{transform:rotate(0) scale(1.04)}.us small{font-size:9px;font-weight:700;color:var(--goldD)}.us p{margin:3px 0;font-size:10px;line-height:1.3}.us .ok{font-size:9px;font-weight:700;color:#4d7a3a}
+.pfl svg{width:92%;height:100px;display:block}.vis{flex:none}.pfl .nd rect,.pfl .nd path{fill:#fff;stroke:var(--ink);stroke-width:2}.pfl .ed path{fill:none;stroke:var(--gold);stroke-width:2;stroke-dasharray:4 4;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-16}}.pfl .dot{fill:var(--warn);offset-path:path("M28 54 C70 54 70 24 110 24 C150 24 150 54 170 54");animation:move 3s ease-in-out infinite}
+@keyframes move{from{offset-distance:0}to{offset-distance:100%}}
+.wf{flex-direction:column;gap:6px;padding:10px;align-items:stretch}.wf .wbar{height:10px;border-radius:3px;background:var(--ink)}.wf .row{display:flex;gap:5px}.wf .row i{flex:1;height:8px;border-radius:999px;background:var(--beige)}.wf .row i:first-child{background:var(--gold)}
+.wf .tbl{display:grid;gap:4px}.wf .tbl i{height:9px;border-radius:2px;background:#fff;border:1px solid var(--line);transform-origin:left;animation:grow 2.4s ease-in-out infinite}.wf .tbl i:nth-child(2){animation-delay:.2s}.wf .tbl i:nth-child(3){animation-delay:.4s}.wf .tbl i:nth-child(4){animation-delay:.6s}
+@keyframes grow{0%{transform:scaleX(.2)}40%,100%{transform:scaleX(1)}}.wf .btn2{align-self:flex-end;width:40px;height:12px;border-radius:999px;background:var(--ink)}
+.kb{gap:6px;padding:8px;align-items:stretch}.kb .col{flex:1;background:#fff;border-radius:6px;padding:5px;display:flex;flex-direction:column;gap:4px;position:relative}.kb small{font-size:8px;font-weight:700;color:var(--mute);text-transform:uppercase}
+.kb i{height:14px;border-radius:3px;background:var(--beige)}.kb .col:last-child i{background:#cfe0c4}.kb .mv{background:var(--gold);animation:slide 3.2s ease-in-out infinite}
+@keyframes slide{0%,20%{transform:translateX(-110%)}45%,65%{transform:translateX(0)}90%,100%{transform:translateX(110%);opacity:.2}}
+.rl{flex-direction:column;gap:6px;padding:10px;align-items:stretch}.rl div{display:flex;align-items:center;gap:5px}.rl span{flex:1;font-size:10px;font-weight:600}.rl i{width:16px;height:16px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:10px;font-weight:700}
+.rl i.y{background:#dcebd2;color:#4d7a3a}.rl i.y::after{content:"✓"}.rl i.n{background:var(--warnBg);color:var(--warn)}.rl i.n::after{content:"–"}
+.comp-h{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--goldD);margin:22px 0 8px}
+@media(max-width:900px){.ba{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){.pfl .dot,.pfl .ed path,.wf .tbl i,.kb .mv{animation:none}}
 .tlabel{font-size:13px;color:var(--mute);margin-bottom:10px}
 .why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:22px 0 10px}
 .why div{background:var(--band);border-radius:14px;padding:16px 18px}
@@ -291,7 +360,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="hi rv">Hello, I'm</div>
     <h1 class="rv d1">Khoa Cao</h1>
     <p class="role rv d2">Business analyst who turns <em>factory and supplier problems</em> into tools people can act on.</p>
-    <p class="meta rv d2">Master's student in Project Management at VAMK · Vaasa, Finland · Open to summer 2027 trainee roles</p>
+    <p class="meta rv d2">4+ years in B2B tech · Master's student, VAMK · Vaasa · Summer 2027 trainee</p>
     <div class="fg rv d3">
       <div><p class="fl">From my work</p><div class="facts">
         <div><span class="num"><span data-to="5">0</span>+</span>production sites use the BI dashboards I helped build</div>
@@ -313,53 +382,53 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <h2 class="rv d1">Two projects. Pick one.</h2>
 <p class="mute rv d2">About 2 minutes each. All numbers on screen are simulated.</p>
 <div class="pick rv d2" role="tablist">
-  <button role="tab" aria-selected="true" data-proj="sotd"><small>In progress · Sourcing</small><b>SOTD: Sourcing on-time tracking</b><span>One app where buyer and supplier share the delivery plan, with a warning before an order slips.</span><em>Business analyst · Jira, Figma, draw.io, Copilot</em><i>View project →</i></button>
+  <button role="tab" aria-selected="true" data-proj="sotd"><small>In progress · Sourcing</small><b>Sourcing On-Time Tracking</b><span>One app where buyer and supplier share the delivery plan, with a warning before an order slips.</span><em>Business analyst · Jira, Figma, draw.io, Copilot</em><i>View project →</i></button>
   <button role="tab" aria-selected="false" data-proj="bi"><small>In daily use · Manufacturing</small><b>BI dashboard for manufacturing plants</b><span>5+ sites moved from 5 tools to one Superset dashboard. 30 min → 5 min to get the numbers.</span><em>BA + Scrum Master · Superset, Jira, Confluence</em><i>View project →</i></button>
 </div>
 </div></section>
 <div class="pjw" data-proj="sotd">
 <section class="band pj" id="p2"><div class="wrap">
-<div class="proj rv" id="project-2"><span class="pn">In progress · Sourcing</span><div class="pt">SOTD: Sourcing on-time tracking</div><p class="pm">Business analyst · Working with the sourcing leader and the purchasing team · Microsoft Copilot, Figma, draw.io, Jira</p></div>
+<div class="proj rv" id="project-2"><span class="pn">In progress · Sourcing</span><div class="pt">Sourcing On-Time Tracking</div><p class="pm">Business analyst · Working with the sourcing leader and the purchasing team · Microsoft Copilot, Figma, draw.io, Jira</p></div>
 <p class="tlabel rv">The project in 10 seconds</p>
 <div class="tldr rv d1">
-  <a href="#sotdFlow"><small>Problem</small><b>Orders tracked in Excel</b><span>Buyer and supplier agree dates back and forth. A delay is found when the order is already late.</span></a>
+  <a href="#sotdProb"><small>Problem</small><b>Orders tracked in Excel</b><span>Buyer and supplier agree dates back and forth. A delay is found when the order is already late.</span></a>
   <a href="#sotdFlow"><small>Solution</small><b>One app for buyer and supplier</b><span>A shared milestone plan, clear rights per role, a warning before an order slips</span></a>
-  <a href="#sotdPilot" class="res"><small>Next</small><b>Pilot: 10 commodities</b><span>Planned for the next 5 months with a customer in the UK</span></a>
+  <a href="#sotdPilot" class="res"><small>Next</small><b>Pilot: 10 commodities</b><span>Planned for the next 5 months at a factory in the UK</span></a>
 </div>
 </div></section>
 <section class="band" id="sotd"><div class="wrap">
-<div class="sec rv" id="sotdFlow"><b>1</b>How one order moves</div>
-<h2 class="rv d1">From PO to delivery. Both sides see the same plan.</h2>
-<ol class="flow rv d2">
-  <li><span class="who">Supplier</span><b>Acknowledges the PO</b><span>Confirms the order and proposes a delivery date.</span></li>
-  <li><span class="who">Supplier</span><b>Proposes milestones</b><span>Drawings, materials, manufacturing, test, shipment.</span></li>
-  <li><span class="who">Buyer</span><b>Approves or counter-proposes</b><span>A counter-proposal needs a reason, so the history stays clear.</span></li>
-  <li><span class="who">Both</span><b>Track each milestone</b><span>One status per PO line, not one Excel file per buyer.</span></li>
-  <li class="alert"><span class="who">System</span><b>Warns early</b><span>A milestone at risk turns amber before the delivery date is missed.</span></li>
-</ol>
-<div class="sec rv"><b>2</b>Try it: two roles, two screens</div>
-<h2 class="rv d1">The buyer sees the whole commodity. The supplier sees only its own POs.</h2>
-<p class="mute rv d2" style="max-width:720px">Each PO follows a tracking template for its commodity. Day counters show who has to act and by when. Risk flags show what could move a date.</p>
+<div class="sec rv" id="sotdProb"><b>1</b>The problem</div>
+<h2 class="rv d1">When do we find out an order is late?</h2>
+<div class="seg rv d2" id="probSeg" data-v="0"><span class="pill"></span><button aria-pressed="true" data-v="0">Today: Excel</button><button aria-pressed="false" data-v="1">With the tool</button></div>
+<div class="otl rv d2" id="otl" data-m="0">
+  <div class="line"><span class="fill"></span></div>
+  <ol></ol>
+  <div class="react"><span class="num" id="reactN">0</span><span id="reactT">days left to react</span></div>
+  <div class="evt" id="evt"></div>
+</div>
+<div class="sec rv" id="sotdFlow" style="margin-top:clamp(40px,6vw,64px)"><b>2</b>How one order moves</div>
+<div class="stepper rv d1" id="stepper"></div>
+<div class="sec rv" style="margin-top:clamp(40px,6vw,64px)"><b>3</b>Try it</div>
+<h2 class="rv d1">Two roles. Two screens.</h2>
 <div class="seg rv d2" id="roleSeg" data-v="0"><span class="pill"></span><button aria-pressed="true" data-v="0">Buyer view</button><button aria-pressed="false" data-v="1">Supplier view</button></div>
 <div class="po rv d2" id="roleView"></div>
-<div class="sec rv"><b>3</b>Where AI comes in (planned)</div>
-<div class="ai rv d1">
-  <div><small>Outside the factory</small><b>External risk alerts</b><p>Flag outside events that could hit a delivery date, so the buyer can act before the supplier is late.</p></div>
-  <div><small>Learning from history</small><b>Patterns per commodity and vendor</b><p>Use how each commodity and vendor has delivered before to predict which orders are likely to slip.</p></div>
+<div class="sec rv"><b>4</b>My part: from discovery to execution</div>
+<div class="ba rv d1">
+  <div class="bc"><div class="vis us"><div class="card1"><small>US-03 · Buyer</small><p>As a buyer, I want to counter-propose a date with a reason, so the history stays clear.</p><span class="ok">✓ 4 acceptance criteria</span></div></div><b>User stories</b><span class="btl">Jira</span></div>
+  <div class="bc"><div class="vis pfl"><svg viewBox="0 0 220 110" aria-hidden="true"><g class="nd"><rect x="6" y="40" width="44" height="28" rx="6"/><rect x="88" y="10" width="44" height="28" rx="6"/><rect x="88" y="72" width="44" height="28" rx="6"/><path d="M170 40 l22 14 -22 14 -22 -14z"/></g><g class="ed"><path d="M50 54 C70 54 70 24 88 24"/><path d="M50 54 C70 54 70 86 88 86"/><path d="M132 24 C150 24 150 54 148 54"/><path d="M132 86 C150 86 150 54 148 54"/></g><circle class="dot" r="4"/></svg></div><b>Process flows</b><span class="btl">draw.io</span></div>
+  <div class="bc"><div class="vis wf"><div class="wbar"></div><div class="row"><i></i><i></i><i></i></div><div class="tbl"><i></i><i></i><i></i><i></i></div><div class="btn2"></div></div><b>Screen mock-ups</b><span class="btl">Figma</span></div>
+  <div class="bc"><div class="vis kb"><div class="col"><small>To do</small><i></i><i></i></div><div class="col"><small>Doing</small><i class="mv"></i></div><div class="col"><small>Done</small><i></i><i></i></div></div><b>Sprint backlog</b><span class="btl">Jira</span></div>
+  <div class="bc"><div class="vis rl"><div><span>Buyer</span><i class="y"></i><i class="y"></i><i class="y"></i></div><div><span>Supplier</span><i class="y"></i><i class="n"></i><i class="y"></i></div><div><span>Admin</span><i class="y"></i><i class="y"></i><i class="n"></i></div></div><b>Roles and rights</b><span class="btl">Access matrix</span></div>
 </div>
-<div class="sec rv" id="sotdPilot"><b>4</b>The pilot and my part</div>
-<div class="plan">
-  <div class="rv d1"><small>Planned pilot · not results yet</small>
-    <div class="pfacts"><div><span class="num">10</span><span>commodities in the pilot</span></div><div><span class="num">5</span><span>months, starting now</span></div><div><span class="num">0</span><span>Excel trackers: the goal</span></div></div>
-    <p class="mute small" style="margin-top:12px">Expected: fewer missed deadlines for both buyer and vendor, and one place to see every order.</p></div>
-  <div class="rv d2"><small>What I do as business analyst</small><ul>
-    <li>Work with the sourcing leader and the purchasing team to turn the tracking problem into user stories for each role.</li>
-    <li>Map the buyer–supplier flow in draw.io and the screens in Figma.</li>
-    <li>Keep the backlog and the acceptance criteria in Jira, sprint by sprint.</li>
-    <li>Define who can see and do what: buyer, supplier and admin each get their own rights.</li></ul></div>
+<div class="sec rv" id="sotdPilot" style="margin-top:clamp(40px,6vw,64px)"><b>5</b>Next: pilot at a factory in the UK</div>
+<div class="nxt rv d1" id="nxt">
+  <div class="t"><span class="num" data-to="10">0</span>commodities</div>
+  <div class="t"><span class="num" data-to="5">0</span>months</div>
+  <div class="t"><span class="num">0</span>Excel trackers</div>
+  <div class="t tai"><span class="num">AI</span>external risk alerts + delivery patterns</div>
 </div>
-<p class="small mute" style="margin-top:22px">The project is still running. Pilot numbers are plans, not results. No client, supplier or order data is shown.</p>
-<div class="bridges"><a class="bridge rv" href="#view">Same thinking, for a Wärtsilä plant. <span>What I would show first</span> <span class="ar">↓</span></a><a class="bridge rv" href="#projects" data-go="bi">Other project: <span>BI dashboard for plants</span> <span class="ar">→</span></a></div>
+<p class="small mute" style="margin-top:16px">Still running: the pilot is planned, not a result. All data on this page is invented.</p>
+<div class="bridges"><a class="bridge rv" href="#view">Why me, for Wärtsilä <span class="ar">↓</span></a><a class="bridge rv" href="#projects" data-go="bi">Other project: <span>BI dashboard for plants</span> <span class="ar">→</span></a></div>
 </div></section>
 </div>
 <div class="pjw" data-proj="bi" hidden>
@@ -444,9 +513,11 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 </div>
 <section class="band alt" id="view"><div class="wrap">
-  <div class="sec rv"><b>+</b>How I would apply it at Wärtsilä</div>
-  <h2 class="rv d1">Safety first. Then the floor.</h2>
-  <p class="mute rv d2">A plant review starts with safety, then production, then quality. Click through it like a manager would.</p>
+  <div class="sec rv"><b>+</b>Why me, for Wärtsilä</div>
+  <h2 class="rv d1">What I bring to the team.</h2>
+  <p class="mute rv d2">Hover or tap a card.</p>
+  <div class="comp rv d2" id="comp"></div>
+  <h3 class="rv" style="font:700 clamp(22px,2.6vw,30px)/1.2 'Space Grotesk';margin:clamp(40px,6vw,64px) 0 14px">Try it: a plant review in 10 seconds</h3>
   <div class="mock rv d2" id="mock">
     <div class="hd"><b>One factory · November 2026 · 5 workstations</b><button class="info" id="info" aria-pressed="false">ⓘ How each number is counted</button></div>
     <div class="tabs" role="tablist">
@@ -579,6 +650,9 @@ $('#info').addEventListener('click',e=>{const on=e.currentTarget.getAttribute('a
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target;el.classList.add('in');io.unobserve(el);
  if(el.classList.contains('facts')||el.classList.contains('fg'))count(el);
  if(el.id==='mock')tab(0);
+ if(el.id==='otl')setProb(+$('#probSeg').dataset.v);
+ if(el.id==='stepper')stRun();
+ if(el.id==='nxt')count(el);
  if(el.querySelector&&el.querySelector('#stage')&&!RM)setTimeout(()=>{if(!$('#baSeg').dataset.touched)setBA(1)},1600);
 }),{threshold:.25});
 $$('.rv').forEach(el=>io.observe(el));
@@ -622,6 +696,38 @@ roleView.innerHTML=`<div class="ph"><b>Supplier portal · ${ME}</b><span class="
 ${x[3]?`<div class="risk"><span class="flag r">⚑ ${x[3][0]}</span> ${x[3][1]}</div>`:''}<div class="sb"><span class="act${x[4][1]?' do':''}">${x[4][0]}</span>${p[4]>=0?'<span class="act">Report a risk</span>':''}</div></div>`}).join('')}</div>
 <div class="pf">Invented orders, suppliers and dates, for illustration only.</div>`};
 seg($('#roleSeg'),r=>r?supplier():buyer())(0);
+/* sourcing: problem timeline */
+const OM=["PO","Drawings","Material","Making","Test","Delivery"],otl=$('#otl');
+otl.querySelector('ol').innerHTML=OM.map(m=>`<li><i></i><span>${m}</span></li>`).join('');
+const oli=[...otl.querySelectorAll('li')],evt=$('#evt'),rN=$('#reactN'),rT=$('#reactT');
+const setProb=m=>{otl.dataset.m=m;oli.forEach(l=>l.className='');evt.classList.remove('show');
+ const stop=m?2:5;otl.querySelector('.fill').style.width='0';
+ requestAnimationFrame(()=>requestAnimationFrame(()=>{otl.querySelector('.fill').style.width=(stop/5*100)+'%'}));
+ oli.forEach((l,k)=>{if(k<stop)setTimeout(()=>l.classList.add('on'),RM?0:k*1600/stop)});
+ setTimeout(()=>{oli[stop].classList.add(m?'flag':'bad');evt.textContent=m?'⚑ Risk flagged at Material. Buyer and supplier agree a recovery plan.':'✗ Found on delivery day. Too late to fix.';evt.classList.add('show');
+  const to=m?18:0;if(RM||!to){rN.textContent=to;return}let v=0;const t=setInterval(()=>{v++;rN.textContent=v;if(v>=to)clearInterval(t)},40)},RM?0:1600);
+ rN.textContent='0';rT.textContent='days left to react (illustrative)'};
+const probSet=seg($('#probSeg'),setProb);
+/* sourcing: stepper */
+const ST=[["Supplier","✓","Acknowledges PO"],["Supplier","▤","Proposes milestones"],["Buyer","⇄","Approves or counters"],["Both","◷","Track with day counters"],["System","⚑","Warns early"]];
+const stp=$('#stepper');stp.innerHTML=ST.map((x,i)=>`<button data-i="${i}" class="${i==4?'w':''}"><span class="ic">${x[1]}</span><small>${x[0]}</small><b>${x[2]}</b></button>`).join('');
+const sb=[...stp.children];let si=0,stimer=null;
+const stShow=i=>{si=i;sb.forEach((b,k)=>b.classList.toggle('on',k==i))};
+const stRun=()=>{if(RM||stimer)return;stimer=setInterval(()=>stShow((si+1)%5),1500)};
+sb.forEach(b=>b.addEventListener('click',()=>{clearInterval(stimer);stimer=null;stShow(+b.dataset.i)}));stShow(0);
+/* Wärtsilä: competence cards */
+const CP=[
+["P","✎","Business analysis","Analyse what the business really needs and turn it into user stories and acceptance criteria that IT can build and test."],
+["P","⇢","Clarify requirements","Ask the right questions, map how the work really flows, and get business and IT to agree before anything is built."],
+["P","▥","Data and dashboards","Make sure every number has a clear source, so managers trust what they see."],
+["P","↻","Agile delivery","Run sprints, keep scope under control and deliver in small, visible steps. AI tools speed up my daily work."],
+["S","⌕","Problem solving","I find the real cause first, then choose the simplest fix that saves time and effort."],
+["S","⚡","Quick to learn","New process, new domain: I ask the right questions and can explain it back quickly."],
+["S","▦","Structured and resilient","Calm and organised when priorities change or deadlines get tight."],
+["S","◍","Global and people-minded","Used to many cultures and stakeholders, from operators to managers and developers. I help departments work together."]];
+const ccard=c=>`<button aria-label="${c[2]}"><div class="in2"><div class="f"><span class="ic">${c[1]}</span><b>${c[2]}</b></div><div class="b"><small>What you get</small><span>${c[3]}</span></div></div></button>`;
+const comp=$('#comp');comp.innerHTML=`<p class="comp-h">Practical skills</p><div class="cg">${CP.filter(c=>c[0]=='P').map(ccard).join('')}</div><p class="comp-h">How I work</p><div class="cg">${CP.filter(c=>c[0]=='S').map(ccard).join('')}</div>`;
+comp.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('flip')));
 /* project picker */
 const pjw=$$('.pjw'),picks=$$('.pick button');
 const pick=(k,go)=>{picks.forEach(b=>b.setAttribute('aria-selected',b.dataset.proj==k));pjw.forEach(w=>w.hidden=w.dataset.proj!=k);if(go)pjw.find(w=>w.dataset.proj==k).scrollIntoView({behavior:RM?'auto':'smooth'})};
